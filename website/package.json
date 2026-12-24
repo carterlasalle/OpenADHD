@@ -10,7 +10,7 @@
     "generate:guides": "node scripts/generate-guides.mjs"
   },
   "dependencies": {
-    "next": "16.1.6",
+    "next": "16.4.5",
     "pdfkit": "^0.17.2",
     "react": "19.2.3",
     "react-dom": "19.2.3"
